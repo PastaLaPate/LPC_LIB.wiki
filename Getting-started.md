@@ -51,3 +51,34 @@ public class Main {
 ```
 
 Congratulation ! You have create a launchpad !
+
+## Use Launchpad
+
+### Create a listener
+
+In this lib you can create a listener !
+
+To use this possibility you must use the interface ``LaunchpadListener``
+
+```java        
+lp.setListener(new LaunchpadListener() {
+   @Override
+   public void PadPressed(Pad pad) {
+     System.out.println(pad.getNote());
+   }
+
+   @Override
+   public void PadReleased(Pad pad) { 
+     System.out.println(pad.getNote());
+   }
+        
+});
+```
+
+### Light a pad
+
+To light a pad you need know the note of pad.
+
+```java
+Pad.getPads().get(note example : 36)
+```
